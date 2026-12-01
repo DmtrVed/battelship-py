@@ -1,4 +1,4 @@
-"""Student bot template.
+""""Student bot template.
 
 A bot has two jobs: place its fleet and choose a shot. Override place_ships
 and choose_shot. Everything else (name, rng, last_shot, last_result) comes
@@ -9,8 +9,7 @@ from ..map import Map, Point
 from ..player import Bot, PlayerView
 
 
-class MyBot(Bot):
-    """Probability density + target mode + endgame optimization (no CellState)."""
+class SuperPuperMega(Bot):
 
     # Возможные строковые представления состояний (нижний регистр)
     _UNKNOWN = ("unknown", "none", "empty", "0")
@@ -100,12 +99,6 @@ class MyBot(Bot):
         return ships
 
     def choose_shot(self, view: PlayerView) -> Point:
-        if not hasattr(self, "_dbg"):
-            self._dbg = True
-            unknowns = view.unknown_points()
-            print("unknown count:", len(unknowns))
-            print("sample unknown state:", view.state(unknowns[0]))
-            print("remaining_ships:", view.remaining_ships)
         self._ensure_state()
         self._update_state(view)
 

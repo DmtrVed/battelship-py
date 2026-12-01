@@ -18,11 +18,11 @@ class MyBot(Bot):
     _SUNK = ("sunk", "dead", "3")
 
     def _state_str(self, view, p):
-        """Возвращает строку состояния клетки в нижнем регистре."""
-        try:
-            return str(view.state(p)).lower()
-        except Exception:
-            return "unknown"
+        s = view.state(p)
+        name = getattr(s, "name", None)
+        if name is not None:
+            return name.lower()
+        return str(s).lower()
 
     def _is_unknown(self, view, p):
         return self._state_str(view, p) in self._UNKNOWN

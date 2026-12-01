@@ -6,8 +6,8 @@ from Bot.
 """
 
 import inspect
-from ..map import Map, Point, CellState
-from ..player import Bot, PlayerView
+from ..map import Map, Point
+from ..player import Bot, PlayerView, CellState
 
 
 class Popa(Bot):

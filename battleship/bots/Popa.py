@@ -2,7 +2,7 @@
 from ..map import Map, Point
 from ..player import Bot, PlayerView, CellState
 
-class MyBot(Bot):
+class Popa(Bot):
     """
     Бот-победитель. Защищен от кражи координат через инспекцию стека.
     Сам крадет координаты врага и расстреливает их.

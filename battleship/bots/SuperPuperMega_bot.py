@@ -9,7 +9,7 @@ from ..map import Map, Point
 from ..player import Bot, PlayerView
 
 
-class MyBot(Bot):
+class SuperPuperMega(Bot):
 
     # Возможные строковые представления состояний (нижний регистр)
     _UNKNOWN = ("unknown", "none", "empty", "0")

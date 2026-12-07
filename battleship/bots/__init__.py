@@ -3,7 +3,7 @@ from .my_bot import MyBot
 from .parity_bot import ParityBot
 from .random_bot import RandomBot
 from .test_bot import TestBot
-from .Boba import Boba
+from .litosov_bot import Litosov_Bot
 
 
-__all__ = ["HuntBot", "MyBot", "ParityBot", "RandomBot", "TestBot", "Boba"]
+__all__ = ["HuntBot", "MyBot", "ParityBot", "RandomBot", "TestBot", "Litosov_Bot"]

@@ -3,7 +3,7 @@ from ..player import Bot, PlayerView, CellState
 from ..ship import SHIP_LENGTHS
 
 
-class Boba(Bot):
+class Litosov_Bot(Bot):
 
     def place_ships(self, board: Map) -> list[list[Point]]:
         """Return a random valid fleet, implemented inside this bot."""

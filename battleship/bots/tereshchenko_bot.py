@@ -3,7 +3,7 @@ from ..player import Bot, PlayerView, CellState
 from ..ship import random_placement
 from battleship.ship import random_placement, validate_fleet
 
-class Bob(Bot):
+class Tereshchenko_Bot(Bot):
     def place_ships(self, board: Map) -> list[list[Point]]:
         coordinates = [
             [(4, 2), (5, 2), (6, 2), (7, 2)],

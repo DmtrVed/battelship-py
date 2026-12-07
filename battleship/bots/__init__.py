@@ -6,6 +6,7 @@ from .test_bot import TestBot
 from .litosov_bot import Litosov_Bot
 from .tereshchenko_bot import Tereshchenko_Bot
 from .belinskaya_bot import Belinskaya_Bot
+from .napuda_bot import Napuda_Bot
 
 
-__all__ = ["HuntBot", "MyBot", "ParityBot", "RandomBot", "TestBot", "Litosov_Bot", "Tereshchenko_Bot", "Belinskaya_Bot"]
+__all__ = ["HuntBot", "MyBot", "ParityBot", "RandomBot", "TestBot", "Litosov_Bot", "Tereshchenko_Bot", "Belinskaya_Bot", "Napuda_Bot"]

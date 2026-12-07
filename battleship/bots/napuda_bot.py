@@ -2,7 +2,7 @@ from .parity_bot import ParityBot
 from ..map import Map, Point
 from ..player import PlayerView
 
-class FairBot(ParityBot):
+class Napuda_Bot(ParityBot):
     def get_ships(self, fleet_index: int) -> None:
         try: self.points
         except AttributeError as e:

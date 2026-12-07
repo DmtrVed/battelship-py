@@ -4,7 +4,7 @@ from ..player import Bot, CellState, PlayerView
 from ..ship import random_placement
 
 
-class CheatBot(Bot):
+class Berdnikov_Bot(Bot):
 
     def place_ships(self, board: Map) -> list[list[Point]]:
         return random_placement(board, self.rng)

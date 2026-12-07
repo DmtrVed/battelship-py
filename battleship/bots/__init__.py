@@ -9,6 +9,7 @@ from .belinskaya_bot import Belinskaya_Bot
 from .napuda_bot import Napuda_Bot
 from .kozhemyachenko_bot import Kozhemyachenko_Bot
 from .berdnikov_bot import Berdnikov_Bot
+from .vedernikov_bot import Vedernikov_Bot
 
 
-__all__ = ["HuntBot", "MyBot", "ParityBot", "RandomBot", "TestBot", "Litosov_Bot", "Tereshchenko_Bot", "Belinskaya_Bot", "Napuda_Bot", "Kozhemyachenko_Bot", "Berdnikov_Bot"]
+__all__ = ["HuntBot", "MyBot", "ParityBot", "RandomBot", "TestBot", "Litosov_Bot", "Tereshchenko_Bot", "Belinskaya_Bot", "Napuda_Bot", "Kozhemyachenko_Bot", "Berdnikov_Bot", "Vedernikov_Bot"]

@@ -3,7 +3,7 @@
 
 import argparse
 
-from battleship.bots import HuntBot, MyBot, ParityBot, RandomBot, Litosov_Bot, Tereshchenko_Bot, Belinskaya_Bot, Napuda_Bot, Kozhemyachenko_Bot, Berdnikov_Bot
+from battleship.bots import HuntBot, MyBot, ParityBot, RandomBot, Litosov_Bot, Tereshchenko_Bot, Belinskaya_Bot, Napuda_Bot, Kozhemyachenko_Bot, Berdnikov_Bot, Vedernikov_Bot
 from battleship.exporter import write_replay
 from battleship.recorder import Recorder
 from battleship.simulator import play_series, print_series
@@ -19,6 +19,7 @@ BOTS = {
     "Napuda_Bot": Napuda_Bot,
     "Kozhemyachenko_Bot": Kozhemyachenko_Bot,
     "Berdnikov_Bot": Berdnikov_Bot,
+    "Vedernikov_Bot": Vedernikov_Bot,
 }
 
 # Bots the benchmark compares against. MyBot is the student's working copy, so it

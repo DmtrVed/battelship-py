@@ -4,7 +4,7 @@ from ..player import Bot, PlayerView
 from ..ship import random_placement, Ship, SHIP_LENGTHS, _try_place
 
 
-class SbBot(Bot):
+class Kozhemyachenko_Bot(Bot):
     def place_ships(self, board: Map) -> list[list[Point]]:
 
         self.whMap = []
